@@ -202,7 +202,7 @@ Each milestone produces a concrete artifact that the user validates before advan
 - [x] Solidity 0.8.35 and TypeScript target ESNext.
 - [x] MIT to AGPL-3.0 relicense for dual-licensing strategy.
 - [x] Playwright MCP installed and configured (`@playwright/mcp` via `node` + full path to `cli.js`, `--headless` flag, Chromium installed). Actual screenshot verification at 3 viewports happens in H1 when implementing screens.
-- [ ] Confirm LaTeX thesis template. PENDING user response.
+- [x] Confirm LaTeX thesis template: the ETSII URJC one.
 - [ ] Verify free tier access: ZeroDev, Fleek, Pinata, Phala, World ID.
 
 ---
@@ -334,7 +334,7 @@ it, for a file the chain makes redundant.
 
 ## PHASE D. Thesis + Defense (H12 to H13)
 
-### Milestone 12. LaTeX thesis (40 to 60 pp. from the Introduction, appendices excluded, ETSII Art. 16), parallel from H0
+### Milestone 12. ✅ LaTeX thesis (40 to 60 pp. from the Introduction, appendices excluded, ETSII Art. 16), parallel from H0
 
 Source kept in a separate private repository (`votain-memory`): Spanish (official) and English versions, built with latexmk.
 
@@ -344,7 +344,9 @@ Source kept in a separate private repository (`votain-memory`): Spanish (officia
 - H12.4 (parallel H9 to H11): chapters 6 and 7.
 - H12.5 (post H11): chapters 8 to 10 + appendices.
 
-### Milestone 13. Defense (4 to 5 days, final week)
+### Milestone 13. ✅ Defense (4 to 5 days, final week)
+
+Defended on 2026-12-15.
 
 Slides Beamer/Slidev 15 to 20 slides, demo video, timed rehearsals.
 

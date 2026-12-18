@@ -228,7 +228,7 @@ automatic path. A manual run deploys what you asked for, and if the image turns
 out identical Heroku says `Nothing to release`, but the host switch and the
 shutdown of the other still happen.
 
-**Before the defence, turn the automatic path off.**
+**Before a demonstration on the enclave, turn the automatic path off.**
 
 ```bash
 gh variable set AUTO_DEPLOY --body none --repo CodeInIA/votain
@@ -237,7 +237,7 @@ gh variable set AUTO_DEPLOY --body none --repo CodeInIA/votain
 With `AUTO_DEPLOY=heroku` and the enclave serving, any commit to `main` that
 touches the backend will drag the hostname back to Heroku and stop the CVM,
 silently, with every test green, doing exactly what it was told. That is the
-right behaviour during development and the wrong behaviour in November.
+right behaviour during development and the wrong behaviour during a demonstration.
 
 ## Deploying the contracts to Amoy
 

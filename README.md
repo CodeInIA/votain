@@ -55,9 +55,9 @@ Votain is a Bachelor's thesis project (TFG) demonstrating how modern cryptograph
 <p align="center"><em>Built for a phone first. 13 languages, including right-to-left Arabic.</em></p>
 
 > Captured against a local Hardhat node with the contracts deployed on it: real elections,
-> real enrolments, real ballots. Nothing is on Polygon Amoy yet, so none of it has faced a
-> public chain. The app also ships a demo dataset for when no contracts are configured, and
-> says so in a banner on every screen while it is in use.
+> real enrolments, real ballots. The contracts have been on Polygon Amoy since 2026-09-28, and
+> the first complete election was held there the day after. The app also ships a demo dataset
+> for when no contracts are configured, and says so in a banner on every screen while it is in use.
 
 ## Architecture overview
 
@@ -241,9 +241,9 @@ the frontend at `votain.app` and the issuer at `api.votain.app`. See [`docs/PLAN
 | H9 | Tally + results | ✅ proved and verified on chain, in-app and from the CLI. IPFS pinning is optional and CLI only: the chain already holds the ballots and the proof |
 | H10 | Frontend on IPFS (4EVERLAND) | ✅ live at `votain.app` |
 | H11 | Backend in a TEE | ✅ verified on Phala (Intel TDX): image pinned by digest, signed provenance, attestation reports that digest. Served from Heroku between sessions, since Phala is $42/month; one workflow switches either way |
-| H12, H13 | Thesis and defense | ⏳ |
+| H12, H13 | Thesis and defense | ✅ defended on 2026-12-15 |
 
-**1008 tests pass**: 17 on the circuits, 222 on the contracts (the end-to-end suite with real Groth16 proofs), 167 on the backend, 602 on the frontend. The Playwright smoke suite renders every screen on desktop, tablet and phone (72).
+**1080 automated tests pass**. 1008 are unit and integration tests: 17 on the circuits, 222 on the contracts (the end-to-end suite with real Groth16 proofs), 167 on the backend, 602 on the frontend. The other 72 are the Playwright smoke suite, which renders every screen on desktop, tablet and phone.
 
 ## Known limits
 

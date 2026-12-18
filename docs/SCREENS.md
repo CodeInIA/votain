@@ -8,7 +8,7 @@ ballots that were actually cast. The elections are in Spanish because the seedin
 names them after the case each one exercises. The interface is in Spanish here too; it ships
 in 13 languages.
 
-Nothing is on Polygon Amoy yet, so none of this has faced a public chain.
+The captures predate the deployment on Polygon Amoy, where the contracts have been since 2026-09-28.
 
 > The top bar in every capture shows **Votante | Organizador**. That is one browser holding
 > both sessions at once, which the app supports on purpose: the same person can run an
